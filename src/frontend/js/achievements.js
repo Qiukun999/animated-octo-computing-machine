@@ -1,3 +1,4 @@
+// 徐睿轩 - 奖项管理模块
 let currentAchievementId = null;
 
 async function loadAchievements() {
