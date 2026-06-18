@@ -336,3 +336,10 @@ GPA = Σ(课程绩点 × 学分) / Σ学分
 | 罗嘉成 | 成绩管理与 GPA 模块 | `src/frontend/pages/grades.html`、`src/frontend/js/grades.js` | 负责成绩管理页面开发，实现成绩录入、成绩修改删除、成绩列表展示、平均分统计和 GPA 统计展示。 |
 | 徐睿轩 | 经历管理与奖项管理模块 | `src/frontend/pages/experiences.html`、`src/frontend/js/experiences.js`、`src/frontend/pages/achievements.html`、`src/frontend/js/achievements.js` | 负责经历管理和奖项管理页面开发，实现项目经历、竞赛经历、实习经历、社会实践、奖学金、荣誉、证书等信息的增删改查。 |
 | 徐梓豪 | 首页、报告、统一样式、文档与测试 | `src/frontend/index.html`、`src/frontend/js/index.js`、`src/frontend/pages/report.html`、`src/frontend/js/report.js`、`src/frontend/js/api.js`、`src/frontend/css/style.css`、`README.md`、`docs/`、`基于Web的大学生个人发展规划管理系统设计报告.md` | 负责系统首页、个人成长报告页面、前端公共 API 封装、统一样式设计、项目说明文档、部署说明文档和最终功能测试。 |
+| 成员 | 分工模块 | 负责文件 | 主要工作 |
+|---|---|---|---|
+| 李超群（组长） | 后端框架、数据库与接口总控 | `src/backend/main.cpp`、`src/backend/database.cpp`、`include/database.h`、`src/database/init_db.sql`、`CMakeLists.txt`、`build.bat` | 负责系统总体架构协调、后端服务搭建、接口路由设计、数据库连接、数据库初始化脚本和项目构建配置。 |
+| 王语上 | 课程管理模块 | `src/frontend/pages/courses.html`、`src/frontend/js/courses.js` | 负责课程管理页面开发，实现课程信息的新增、查询、修改、删除，以及课程列表展示和前后端数据交互。 |
+| 罗嘉成 | 成绩管理与 GPA 模块 | `src/frontend/pages/grades.html`、`src/frontend/js/grades.js` | 负责成绩管理页面开发，实现成绩录入、成绩修改删除、成绩列表展示、平均分统计和 GPA 统计展示。 |
+| 徐睿轩 | 经历管理与奖项管理模块 | `src/frontend/pages/experiences.html`、`src/frontend/js/experiences.js`、`src/frontend/pages/achievements.html`、`src/frontend/js/achievements.js` | 负责经历管理和奖项管理页面开发，实现项目经历、竞赛经历、实习经历、社会实践、奖学金、荣誉、证书等信息的增删改查。 |
+| 徐梓豪 | 首页、报告、统一样式、文档与测试 | `src/frontend/index.html`、`src/frontend/js/index.js`、`src/frontend/pages/report.html`、`src/frontend/js/report.js`、`src/frontend/js/api.js`、`src/frontend/css/style.css`、`README.md`、`docs/`、`基于Web的大学生个人发展规划管理系统设计报告.md` | 负责系统首页、个人成长报告页面、前端公共 API 封装、统一样式设计、项目说明文档、部署说明文档和最终功能测试。 |
