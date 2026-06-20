@@ -1,22 +1,33 @@
 @echo off
 chcp 65001 >nul
 
-REM 检查是否已经初始化过 Visual Studio 环境
+set "VS2026=C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvars64.bat"
+set "VS2022=C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+set "VS2019=C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
+set "VSWHERE=C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe"
+
 if defined VSCMD_VER (
     echo Visual Studio environment already initialized
 ) else (
-    set "VS2022=C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
-    set "VS2019=C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build\vcvars64.bat"
-
-    if exist "%VS2022%" (
+    if exist "%VS2026%" (
+        call "%VS2026%"
+    ) else if exist "%VS2022%" (
         call "%VS2022%"
     ) else if exist "%VS2019%" (
         call "%VS2019%"
-    ) else (
-        echo Error: Visual Studio not found
-        pause
-        exit /b 1
+    ) else if exist "%VSWHERE%" (
+        for /f "usebackq tokens=*" %%i in (`"%VSWHERE%" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do (
+            if exist "%%i\VC\Auxiliary\Build\vcvars64.bat" call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+        )
     )
+)
+
+where cl >nul 2>&1
+if %ERRORLEVEL% NEQ 0 (
+    echo Error: C++ build tools not found.
+    echo Open Visual Studio Installer, click Modify, and install "Desktop development with C++".
+    pause
+    exit /b 1
 )
 
 if not exist "bin" mkdir bin
