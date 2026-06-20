@@ -2930,14 +2930,11 @@ valgrind --leak-check=full ./pdp_server
 
 ### 附录A：开发团队
 
-| 姓名 | 角色 | 主要职责 |
-|-----|------|---------|
-| 李超群 | 组长 | 总体架构设计、项目管理、后端核心开发 |
-| 王语上 | 组员 | 前端页面开发、UI设计、用户体验优化 |
-| 罗嘉成 | 组员 | 数据库设计、SQL优化、数据迁移 |
-| 徐梓豪 | 组员 | 后端API实现、性能优化、部署配置 |
-| 徐睿轩 | 组员 | 系统测试、文档编写、质量保证 |
-
+李超群：后端框架、数据库与接口总控
+王语上：课程管理模块
+罗嘉成：成绩管理与 GPA 模块
+徐睿轩：经历管理与奖项管理模块
+徐梓豪：首页、报告、统一样式、文档与测试
 ### 附录B：参考资料
 
 **技术文档**：
@@ -2959,27 +2956,25 @@ valgrind --leak-check=full ./pdp_server
 
 ### 附录C：项目仓库
 
-- **GitHub**: https://github.com/your-repo/pdp-system
-- **文档**: https://your-docs-site.com
-- **演示**: http://demo.your-site.com
+- **GitHub**:https://github.com/Qiukun999/animated-octo-computing-machine
 
 ### 附录D：联系方式
 
 如有问题或建议，请通过以下方式联系我们：
 
-- **Email**: pdp-system@example.com
-- **Issue Tracker**: https://github.com/your-repo/pdp-system/issues
+- **Email**: 3567529113@qq.com
+- **Issue Tracker**: https://github.com/Qiukun999/animated-octo-computing-machine
 - **QQ群**: 123456789
 
 ---
 
 **项目完成时间**：2026年4月
 
-**课程**：软件工程课程设计
+**课程**：软件体系结构
 
-**指导教师**：XXX 教授
+**指导教师**：王国龙 教授
 
-**学校**：XXX大学 计算机科学与技术学院
+**学校**：对外经济贸易大学 智数学院
 
 ---
 
