@@ -1,6 +1,7 @@
 let currentCourseId = null;
 
-// 加载课程列表
+// 加载课程列表aaa
+
 async function loadCourses() {
     try {
         const result = await courseAPI.getAll();
@@ -94,9 +95,9 @@ async function saveCourse() {
     }
 }
 
-// 删除课程
+
 async function deleteCourse(id) {
-    if (!confirm('确定要删除这门课程吗？')) {
+    if (!confirm('ni确定要删除这门课程吗？')) {
         return;
     }
 
